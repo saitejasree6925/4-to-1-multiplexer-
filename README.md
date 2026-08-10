@@ -69,3 +69,4 @@ gtkwave mux4to1.vcd
 
 Digital Logic Design Project
 author:sai teja sree 
+author:sai teja sree 
